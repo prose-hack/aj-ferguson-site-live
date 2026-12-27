@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "posts": [
+    {
+      "date": "2026-12-22",
+      "title": "Close in Spirit",
+      "subtitle": "",
+      "url": "/smoke-test/2026/12/22/close-in-spirit/",
+      "image": "/smoke-test/2026/12/22/close-in-spirit/close-in-spirit-map.png",
+      "media": [],
+      "offers": []
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Context Rush",
+      "subtitle": "",
+      "url": "/smoke-test/2026/12/21/context-rush/",
+      "image": "/smoke-test/2026/12/21/context-rush/cyborg-mask.webp",
+      "media": [],
+      "offers": []
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Slop Grenades",
+      "subtitle": "a tight set of bullets worth reading.",
+      "url": "/smoke-test/2026/12/15/slop-grenades/",
+      "image": null,
+      "media": [],
+      "offers": []
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Tunneling Sideways",
+      "subtitle": "navigation and topography underground",
+      "url": "/smoke-test/2026/12/09/tunneling-sideways/",
+      "image": "/smoke-test/2026/12/09/tunneling-sideways/pasted-image-1796848631569.webp",
+      "media": [],
+      "offers": []
+    },
+    {
+      "date": "2026-12-08",
+      "title": "House Rules",
+      "subtitle": "How this blog works.",
+      "url": "/smoke-test/2026/12/08/house-rules/",
+      "image": null,
+      "media": [],
+      "offers": []
+    }
+  ]
+}
