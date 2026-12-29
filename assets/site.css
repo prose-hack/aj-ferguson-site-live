@@ -754,7 +754,12 @@ body.home .colophon .colo-links { font-size: 14px; }
 [data-organelle][data-stage="4"] .org-bank { transform: translateY(22px) scale(0.15); opacity: 0; }
 [data-organelle][data-stage="4"] .org-cad { transform: translate(-22px, 6px) scale(0.15); opacity: 0; }
 [data-organelle][data-stage="4"] .org-rocket { transform: translate(22px, 6px) scale(0.15); opacity: 0; }
-[data-organelle][data-stage="4"] .org-ves { opacity: 1; transform: translateY(0); }
+@keyframes org-dissolve {
+  0% { opacity: 0; transform: translateY(8px); }
+  25%, 55% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-5px); }
+}
+[data-organelle][data-stage="4"] .org-ves { animation: org-dissolve 1.2s ease forwards; transition: none; }
 @media (max-width: 720px) {
   .organelle-row { flex-direction: column; align-items: stretch; gap: .4rem; }
   .organelle-toy { flex: none; width: 100%; max-width: 340px; margin: .25rem auto .6rem; }
@@ -762,4 +767,5 @@ body.home .colophon .colo-links { font-size: 14px; }
 @media (prefers-reduced-motion: reduce) {
   .org-membrane, .org-billfloat, .org-sig, .org-sig2, .org-sig3 { animation: none; }
   .org-grow, .org-ves { transition: none; }
+  [data-organelle][data-stage="4"] .org-ves { animation: none; opacity: 0; }
 }
